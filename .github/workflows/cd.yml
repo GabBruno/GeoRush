@@ -20,7 +20,7 @@ jobs:
       tag: ${{ steps.semver.outputs.tag }}
     steps:
       - name: Checkout completo (com tags e histórico)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -104,7 +104,7 @@ jobs:
     environment: production
     steps:
       - name: Checkout raso (contexto git para o gh release)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Baixar o mesmo pacote validado em staging
         uses: actions/download-artifact@v4
